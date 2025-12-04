@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Awareness</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <div class="nav-menu">
+                <button class="nav-btn active" onclick="scrollToSection('home')">
+                    <i class="fas fa-home"></i> Home
+                </button>
+                <button class="nav-btn" onclick="scrollToSection('tips')">
+                    <i class="fas fa-lightbulb"></i> Tips
+                </button>
+                <button class="nav-btn" onclick="scrollToSection('threats')">
+                    <i class="fas fa-bug"></i> Cyber Threats
+                </button>
+                <button class="nav-btn" onclick="scrollToSection('tools')">
+                    <i class="fas fa-tools"></i> Tools & Resources
+                </button>
+                <button class="nav-btn" onclick="scrollToSection('quiz')">
+                    <i class="fas fa-brain"></i> Quiz
+                </button>
+                <button class="nav-btn" onclick="scrollToSection('news')">
+                    <i class="fas fa-newspaper"></i> Cyber News
+                </button>
+                <button class="nav-btn" onclick="scrollToSection('contact')">
+                    <i class="fas fa-exclamation-triangle"></i> Report Incident
+                </button>
+                <button class="nav-btn" onclick="window.open('https://docs.google.com/presentation/d/17zPQ5Bax1-BclaCWWdzspRAxP79zQpSv/edit?usp=drivesdk&ouid=105599194291709875230&rtpof=true&sd=true', '_blank')">
+                    <i class="fas fa-file-powerpoint"></i> View PPT 
+                </button>
+            </div>
+        </nav>
+
+        <!-- Home Section -->
+        <section id="home">
+            <header>
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h1>Cyber Security Awareness</h1>
+                <p class="tagline">Protecting digital future with essential security practices. Stay safe online with expert tips and resources from cyber security authorities.</p>
+            </header>
+
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Securing India's Digital Transformation</h2>
+                    <p>As India rapidly digitizes with initiatives like Digital India, cyber security has become crucial for protecting citizens, businesses, and national infrastructure. Cyber criminals are constantly developing new methods to target Indian users.</p>
+                    <p>This page provides essential information aligned with cyber security guidelines to help you protect yourself, your family, and your business from online threats.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-secondary" id="testKnowledgeBtn">
+                            <i class="fas fa-brain"></i> Test Your Knowledge
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cyber Security">
+                </div>
+            </section>
+
+            <h2 class="section-title"> Cyber Security Statistics</h2>
+            <div class="statistics">
+                <div class="stat-card">
+                    <div class="stat-number">68%</div>
+                    <div class="stat-text">increase in cyber crimes in India (2022-23)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">₹18.2K Cr</div>
+                    <div class="stat-text">estimated loss from cyber crimes in India (2023)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">47%</div>
+                    <div class="stat-text">of Indian organizations faced ransomware attacks</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1.3M+</div>
+                    <div class="stat-text">cyber security incidents reported to CERT-In (2023)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips Section -->
+        <section id="tips">
+            <h2 class="section-title">Essential Security Tips for Indian Users</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3 class="tip-title">Strong Passwords</h3>
+                    <p>Use unique, complex passwords for each account, especially for banking and Aadhaar-linked services. Consider using a password manager to keep track of them securely.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3 class="tip-title">Two-Factor Authentication</h3>
+                    <p>Enable 2FA on all important accounts including banking, email, and social media. Use Indian government-approved authenticator apps when available.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-software"></i>
+                    </div>
+                    <h3 class="tip-title">Update Software</h3>
+                    <p>Keep your operating system, apps, and antivirus software updated to protect against known vulnerabilities. Enable automatic updates when possible.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3 class="tip-title">Secure Networks</h3>
+                    <p>Avoid using public Wi-Fi for sensitive transactions like banking or UPI payments. Use a VPN when connecting to public networks in India.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="tip-title">Phishing Awareness</h3>
+                    <p>Be cautious of unsolicited emails, SMS, and WhatsApp messages claiming to be from banks, government agencies, or delivery services.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <h3 class="tip-title">Backup Data</h3>
+                    <p>Regularly backup important files to an external drive or Indian cloud service to protect against ransomware and data loss.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Common Cyber Threats Section -->
+        <section id="threats">
+            <h2 class="section-title">Common Cyber Threats</h2>
+            <div class="threats-container">
+                <div class="threats-tabs">
+                    <button class="threat-tab active" data-threat="phishing">
+                        <i class="fas fa-fish"></i> Phishing
+                    </button>
+                    <button class="threat-tab" data-threat="malware">
+                        <i class="fas fa-bug"></i> UPI Fraud
+                    </button>
+                    <button class="threat-tab" data-threat="ransomware">
+                        <i class="fas fa-lock"></i> Ransomware
+                    </button>
+                    <button class="threat-tab" data-threat="social-engineering">
+                        <i class="fas fa-user-secret"></i> KYC Fraud
+                    </button>
+                    <button class="threat-tab" data-threat="ddos">
+                        <i class="fas fa-network-wired"></i> DDoS Attacks
+                    </button>
+                </div>
+
+                <div class="threat-content active" id="phishing-content">
+                    <div class="threat-header">
+                        <div class="threat-icon">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                        <div class="threat-info">
+                            <h3>Phishing Attacks</h3>
+                            <p>Deceptive attempts to obtain sensitive information by disguising as trustworthy Indian entities</p>
+                        </div>
+                    </div>
+                    <p>Phishing is a major threat in India, with attackers impersonating banks, government agencies (like Income Tax Department), and popular Indian services. These attacks often come via SMS, WhatsApp, or email and target financial information and Aadhaar details.</p>
+                    
+                    <div class="threat-stats">
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">42%</div>
+                            <div class="threat-stat-label">of cyber crimes in India involve phishing</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">3.5L</div>
+                            <div class="threat-stat-label">phishing attempts blocked in India monthly</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">₹15K</div>
+                            <div class="threat-stat-label">average loss per phishing victim in India</div>
+                        </div>
+                    </div>
+
+                    <div class="prevention-tips">
+                        <h4>How to Protect Yourself:</h4>
+                        <ul>
+                            <li>Verify sender details before clicking links in messages</li>
+                            <li>Check URLs carefully - look for misspellings of Indian brands</li>
+                            <li>Never share OTP, UPI PIN, or banking passwords via message</li>
+                            <li>Use official apps from Google Play Store or Apple App Store</li>
+                            <li>Enable multi-factor authentication on all important accounts</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="threat-content" id="malware-content">
+                    <div class="threat-header">
+                        <div class="threat-icon">
+                            <i class="fas fa-bug"></i>
+                        </div>
+                        <div class="threat-info">
+                            <h3>UPI & Digital Payment Fraud</h3>
+                            <p>Scams targeting India's Unified Payments Interface and digital payment systems</p>
+                        </div>
+                    </div>
+                    <p>As digital payments grow rapidly in India, UPI fraud has become increasingly common. Scammers use various techniques including fake UPI payment requests, QR code scams, and SIM swap attacks to steal money from users' bank accounts.</p>
+                    
+                    <div class="threat-stats">
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">84%</div>
+                            <div class="threat-stat-label">of digital banking fraud in India involves UPI</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">₹150 Cr+</div>
+                            <div class="threat-stat-label">lost to UPI fraud in 2023</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">65%</div>
+                            <div class="threat-stat-label">increase in UPI fraud cases year-over-year</div>
+                        </div>
+                    </div>
+
+                    <div class="prevention-tips">
+                        <h4>How to Protect Yourself:</h4>
+                        <ul>
+                            <li>Never share your UPI PIN with anyone</li>
+                            <li>Verify the recipient's details before making payments</li>
+                            <li>Use official UPI apps from your bank</li>
+                            <li>Enable transaction alerts and regularly check bank statements</li>
+                            <li>Avoid scanning QR codes from unknown sources</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="threat-content" id="ransomware-content">
+                    <div class="threat-header">
+                        <div class="threat-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <div class="threat-info">
+                            <h3>Ransomware</h3>
+                            <p>Malicious software that blocks access to systems until a ransom is paid</p>
+                        </div>
+                    </div>
+                    <p>Ransomware attacks have targeted Indian businesses, hospitals, and government organizations. These attacks encrypt valuable data and demand payment, often in cryptocurrency, to restore access. Indian organizations are increasingly being targeted by ransomware groups.</p>
+                    
+                    <div class="threat-stats">
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">47%</div>
+                            <div class="threat-stat-label">of Indian organizations hit by ransomware in 2023</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">₹8.5 Cr</div>
+                            <div class="threat-stat-label">average ransomware demand in India</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">18 days</div>
+                            <div class="threat-stat-label">average downtime after attack in India</div>
+                        </div>
+                    </div>
+
+                    <div class="prevention-tips">
+                        <h4>How to Protect Yourself:</h4>
+                        <ul>
+                            <li>Regularly backup important data following the 3-2-1 rule</li>
+                            <li>Keep all systems patched and updated</li>
+                            <li>Use application whitelisting to prevent unauthorized programs</li>
+                            <li>Train employees to recognize phishing attempts</li>
+                            <li>Segment networks to limit spread of infection</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="threat-content" id="social-engineering-content">
+                    <div class="threat-header">
+                        <div class="threat-icon">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <div class="threat-info">
+                            <h3>KYC & SIM Swap Fraud</h3>
+                            <p>Social engineering attacks targeting Indian documentation and mobile services</p>
+                        </div>
+                    </div>
+                    <p>KYC (Know Your Customer) fraud is prevalent in India, where scammers impersonate bank representatives, government officials, or service providers to obtain personal documents. SIM swap fraud involves transferring a victim's mobile number to a scammer's SIM card to bypass two-factor authentication.</p>
+                    
+                    <div class="threat-stats">
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">32%</div>
+                            <div class="threat-stat-label">of social engineering attacks in India involve KYC</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">₹125 Cr</div>
+                            <div class="threat-stat-label">estimated loss from SIM swap fraud in 2023</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">58%</div>
+                            <div class="threat-stat-label">increase in KYC-related fraud complaints</div>
+                        </div>
+                    </div>
+
+                    <div class="prevention-tips">
+                        <h4>How to Protect Yourself:</h4>
+                        <ul>
+                            <li>Never share Aadhaar, PAN, or other KYC documents digitally unless verified</li>
+                            <li>Visit bank branches or official websites for KYC updates</li>
+                            <li>Register for mobile number porting alerts with your telecom provider</li>
+                            <li>Use biometric authentication where available</li>
+                            <li>Verify identities through alternative channels before sharing information</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="threat-content" id="ddos-content">
+                    <div class="threat-header">
+                        <div class="threat-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <div class="threat-info">
+                            <h3>DDoS Attacks</h3>
+                            <p>Distributed Denial of Service attacks overwhelm Indian systems with traffic</p>
+                        </div>
+                    </div>
+                    <p>DDoS attacks have targeted Indian government websites, financial institutions, and critical infrastructure. These attacks flood systems with traffic to disrupt services, often as a form of hacktivism or extortion. Indian organizations face an increasing number of sophisticated DDoS attacks.</p>
+                    
+                    <div class="threat-stats">
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">2.1M</div>
+                            <div class="threat-stat-label">DDoS attacks on Indian targets in 2023</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">78%</div>
+                            <div class="threat-stat-label">increase in DDoS attacks on Indian targets</div>
+                        </div>
+                        <div class="threat-stat">
+                            <div class="threat-stat-value">₹90K</div>
+                            <div class="threat-stat-label">average cost per hour of downtime for Indian businesses</div>
+                        </div>
+                    </div>
+
+                    <div class="prevention-tips">
+                        <h4>How to Protect Yourself:</h4>
+                        <ul>
+                            <li>Use DDoS protection services from Indian CERT-In empaneled providers</li>
+                            <li>Implement rate limiting on servers and applications</li>
+                            <li>Monitor network traffic for unusual patterns</li>
+                            <li>Have an incident response plan specifically for DDoS attacks</li>
+                            <li>Ensure adequate bandwidth to handle traffic spikes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools & Resources Section -->
+        <section id="tools">
+            <h2 class="section-title">Cyber Security Tools & Resources</h2>
+            <div class="tools-container">
+                <p>Access these tools and resources to enhance your cyber security practices.</p>
+                
+                <div class="tools-grid">
+                    <!-- Government & NGO Links -->
+                    <div class="tools-category">
+                        <h4><i class="fas fa-link"></i> Indian Government Resources</h4>
+                        <ul class="tools-list">
+                            <li>
+                                <a href="https://www.cert-in.org.in" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>CERT-In (Indian Computer Emergency Response Team)
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.cybercrime.gov.in" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>National Cyber Crime Reporting Portal
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.meity.gov.in" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>Ministry of Electronics & IT
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.digilocker.gov.in" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>DigiLocker (Secure Document Storage)
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.uidai.gov.in" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>UIDAI (Aadhaar Security Guidelines)
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Free Tools Section -->
+                    <div class="tools-category">
+                        <h4><i class="fas fa-tools"></i> Free Security Tools</h4>
+                        
+                        <ul class="tools-list">
+                            <li>
+                                <a href="https://cybervolunteers.mha.gov.in" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>Cyber Volunteer Program
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.cyberswachhtakendra.gov.in" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>Cyber Swachhta Kendra
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.antivirus.gov.in" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>Free Antivirus from Government
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Awareness Resources -->
+                    <div class="tools-category">
+                        <h4><i class="fas fa-file-download"></i>Awareness Resources in India </h4>
+                        <ul class="tools-list">
+                            <li>
+                                <a href="#" onclick="window.open('https://share.google/qcbuIQ8sgLorDkK4O', '_blank')">
+                                    <i class="fas fa-download"></i>Cyber Safety Tips (Hindi)
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" onclick="window.open('https://share.google/iniJGHQi2uPuBRjGv','_blank')">
+                                    <i class="fas fa-download"></i>Digital Payment Security Guide
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" onclick="window.open('https://share.google/jx0h3aNTLGAlGGNwU','_blank')">
+                                    <i class="fas fa-download"></i>Aadhaar Security Guidelines
+                                </a>
+                            </li>
+                
+                            <li>
+                                <a href="#" onclick="window.open('https://share.google/eeLTWXYa7xnf2zwz8','_blank')">
+                                    <i class="fas fa-download"></i>Social Media Safety (India)
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz">
+            <h2 class="section-title">Cyber Security Quiz</h2>
+            <div class="quiz-container" id="quizContainer">
+                <div class="quiz-header">
+                    <h3>Test Your Cyber Security Knowledge</h3>
+                    <p>Answer these 5 questions to see how well you understand cyber security</p>
+                </div>
+                
+                <div class="quiz-progress">
+                    <div class="quiz-progress-bar" id="quizProgress"></div>
+                </div>
+                
+                <div class="quiz-content" id="quizContent">
+                    <!-- Quiz questions will be inserted here by JavaScript -->
+                </div>
+                
+                <div class="quiz-navigation">
+                    <button class="btn btn-secondary" id="prevQuestion" disabled>
+                        <i class="fas fa-arrow-left"></i> Previous
+                    </button>
+                    <div class="quiz-score" id="quizScore">Score: 0/5</div>
+                    <button class="btn btn-primary" id="nextQuestion">
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Cyber News Section -->
+        <section id="news">
+            <h2 class="section-title">Latest Cyber News & Updates</h2>
+            <div class="news-container">
+                <p>Stay informed about the latest cyber security threats, trends, and protection strategies relevant to India.</p>
+                
+                <div class="news-grid">
+                    <div class="news-card">
+                        <div class="news-image" style="background-image: url('https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                        <div class="news-content">
+                            <div class="news-date">October 15, 2023</div>
+                            <h4 class="news-title">Rise in UPI Fraud Cases in India</h4>
+                            <p class="news-excerpt">RBI issues new guidelines for banks to enhance UPI security as fraud cases increase by 65% year-over-year.</p>
+                            <button class="btn btn-secondary" onclick="openNewsLink('https://www.rbi.org.in')">
+                                Read More <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="news-card">
+                        <div class="news-image" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                        <div class="news-content">
+                            <div class="news-date">October 10, 2023</div>
+                            <h4 class="news-title">CERT-In Issues High Severity Alert</h4>
+                            <p class="news-excerpt">Indian Computer Emergency Response Team warns of critical vulnerabilities in popular software used in India.</p>
+                            <button class="btn btn-secondary" onclick="openNewsLink('https://www.cert-in.org.in')">
+                                Read More <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="news-card">
+                        <div class="news-image" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                        <div class="news-content">
+                            <div class="news-date">October 5, 2023</div>
+                            <h4 class="news-title">New Digital Personal Data Protection Act</h4>
+                            <p class="news-excerpt">India's new data protection law comes into effect, changing how organizations handle citizen data.</p>
+                            <button class="btn btn-secondary" onclick="openNewsLink('https://www.meity.gov.in')">
+                                Read More <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="btn-container">
+                    <button class="btn btn-primary" onclick="openNewsLink('https://www.cert-in.org.in')">
+                        <i class="fas fa-external-link-alt"></i> Visit CERT-In for Latest Alerts
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2 class="section-title">Contact & Report Cyber Incidents in India</h2>
+            <div class="contact-container">
+                <p>If you've encountered a cyber security issue or need assistance, use these official Indian resources to get help.</p>
+                
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h4>Cyber Crime Helpline</h4>
+                        <p>Report cyber crimes and get immediate assistance from Indian authorities</p>
+                        <button class="btn btn-danger" onclick="openContactLink('tel:1930')">
+                            <i class="fas fa-phone"></i> Call National Helpline 1930
+                        </button>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Report Online</h4>
+                        <p>File a cyber crime report with the National Cyber Crime Reporting Portal</p>
+                        <button class="btn btn-primary" onclick="openContactLink('https://www.cybercrime.gov.in')">
+                            <i class="fas fa-external-link-alt"></i> Visit CyberCrime.gov.in
+                        </button>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>CERT-In Help Desk</h4>
+                        <p>Get guidance from Indian Computer Emergency Response Team</p>
+                        <button class="btn btn-primary" onclick="openContactLink('https://www.cert-in.org.in')">
+                            <i class="fas fa-external-link-alt"></i> Contact CERT-In
+                        </button>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email Support</h4>
+                        <p>Send detailed reports to Indian cyber security authorities</p>
+                        <button class="btn btn-secondary" onclick="openContactLink('mailto:incident@cert-in.org.in')">
+                            <i class="fas fa-envelope"></i> Email CERT-In
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="btn-container">
+                    <button class="btn btn-danger" onclick="openContactLink('https://www.cybercrime.gov.in')">
+                        <i class="fas fa-exclamation-triangle"></i> Emergency Cyber Crime Help
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
